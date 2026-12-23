@@ -1,0 +1,34 @@
+seed: 20261222
+delta: 1.0e-5
+epsilons: [0.5, 1, 2, 4, 8]
+fits: 64
+fits_large: 32
+null_fits: 16
+control_fits: 16
+utility_fits: 10
+attack_records: 20000
+dcr_queries: 2000
+bootstrap: 1000
+rare_share: 0.001
+rare_share_check: 0.005
+
+datasets:
+  acs:
+    test: 20000
+    reserve: 10000
+    small_band: [3, 4, 5, 7]
+    large_band: [1]
+  uci:
+    test: 5000
+    reserve: 4900
+    small_band: [0, 4, 5, 6]
+    large_band: [2]
+
+configurations:
+  acs_small: {dataset: acs, pool: 4000, null_rows: 2000}
+  acs_main: {dataset: acs, pool: 20000, null_rows: 10000}
+  acs_large: {dataset: acs, pool: 80000, null_rows: 0}
+  uci_small: {dataset: uci, pool: 4000, null_rows: 2000}
+  uci_main: {dataset: uci, pool: 20000, null_rows: 4900}
+
+main: [acs_main, uci_main]

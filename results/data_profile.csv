@@ -1,0 +1,10 @@
+dataset,step,value
+acs,read psam_p06.csv,378817.0
+acs,read psam_p48.csv,268100.0
+acs,ACSIncome filter,331589.0
+acs,one person per household,194513.0
+acs,share with target 1,0.4152
+uci,read,30000.0
+uci,rows that repeat an earlier row,35.0
+uci,after removing repeats,29965.0
+uci,share with target 1,0.2213

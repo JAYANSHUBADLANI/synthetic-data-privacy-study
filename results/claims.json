@@ -1,0 +1,268 @@
+{
+  "validity": {
+    "null_cells": 40,
+    "largest_abs_z": 1.7073077661999925,
+    "z_limit": 3.2272184259631627,
+    "null_ok": true,
+    "smallest_control_advantage": 0.9997644837499999,
+    "control_ok": true
+  },
+  "claim_1_dcr": {
+    "acs_main": {
+      "settings": 14,
+      "spearman": 0.5120879120879122
+    },
+    "uci_main": {
+      "settings": 14,
+      "spearman": 0.3626373626373627
+    },
+    "outcome": "holds"
+  },
+  "claim_1_nndr": {
+    "acs_main": {
+      "settings": 14,
+      "spearman": 0.5868131868131868
+    },
+    "uci_main": {
+      "settings": 14,
+      "spearman": 0.3934065934065934
+    },
+    "outcome": "holds"
+  },
+  "claim_2": {
+    "outcome": "fails",
+    "pairs": [
+      {
+        "configuration": "acs_main",
+        "better": "copula",
+        "worse": "marginals",
+        "utility_gain": {
+          "estimate": 0.3587596601081431,
+          "low": 0.3420086641050131,
+          "high": 0.37559751938625224
+        },
+        "advantage_change": {
+          "estimate": 0.001603694687500018,
+          "low": -0.0024594274878814207,
+          "high": 0.005707929527025255
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "acs_main",
+        "better": "tree",
+        "worse": "marginals",
+        "utility_gain": {
+          "estimate": 0.36300091647140353,
+          "low": 0.3469951125974755,
+          "high": 0.3806093604762939
+        },
+        "advantage_change": {
+          "estimate": 0.2726030559375,
+          "low": 0.2679879881300752,
+          "high": 0.27731325522213285
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "acs_main",
+        "better": "tree",
+        "worse": "copula",
+        "utility_gain": {
+          "estimate": 0.004241256363260448,
+          "low": -0.004639666186061837,
+          "high": 0.013321229383004115
+        },
+        "advantage_change": {
+          "estimate": 0.27099936125,
+          "low": 0.2664361593639533,
+          "high": 0.275706044435363
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "acs_main",
+        "better": "cart",
+        "worse": "marginals",
+        "utility_gain": {
+          "estimate": 0.42364178395409946,
+          "low": 0.4072607983311364,
+          "high": 0.44063473608953696
+        },
+        "advantage_change": {
+          "estimate": 0.28620224437499997,
+          "low": 0.28195149125415897,
+          "high": 0.29055545361839485
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "acs_main",
+        "better": "cart",
+        "worse": "copula",
+        "utility_gain": {
+          "estimate": 0.06488212384595637,
+          "low": 0.05866409650274686,
+          "high": 0.0713086995623879
+        },
+        "advantage_change": {
+          "estimate": 0.2845985496875,
+          "low": 0.28014144843682787,
+          "high": 0.289071210024609
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "acs_main",
+        "better": "cart",
+        "worse": "tree",
+        "utility_gain": {
+          "estimate": 0.060640867482695926,
+          "low": 0.052414096570133135,
+          "high": 0.06940244770893972
+        },
+        "advantage_change": {
+          "estimate": 0.013599188437499965,
+          "low": 0.009250476487239853,
+          "high": 0.01820554393206242
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "uci_main",
+        "better": "copula",
+        "worse": "marginals",
+        "utility_gain": {
+          "estimate": 0.16597592896604352,
+          "low": 0.14157081436973892,
+          "high": 0.1890084588480724
+        },
+        "advantage_change": {
+          "estimate": -0.003500441562500012,
+          "low": -0.0069079464309971216,
+          "high": 0.00023648160482684697
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "uci_main",
+        "better": "tree",
+        "worse": "marginals",
+        "utility_gain": {
+          "estimate": 0.260763766202878,
+          "low": 0.23265320926286606,
+          "high": 0.2895323182203786
+        },
+        "advantage_change": {
+          "estimate": 0.019334600625000004,
+          "low": 0.0155810849057548,
+          "high": 0.02343966674909436
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "uci_main",
+        "better": "tree",
+        "worse": "copula",
+        "utility_gain": {
+          "estimate": 0.09478783723683448,
+          "low": 0.06954951994798625,
+          "high": 0.11901020677888442
+        },
+        "advantage_change": {
+          "estimate": 0.022835042187500015,
+          "low": 0.01872178820020803,
+          "high": 0.02689137379789981
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "uci_main",
+        "better": "cart",
+        "worse": "marginals",
+        "utility_gain": {
+          "estimate": 0.30032805266187856,
+          "low": 0.27302055285984295,
+          "high": 0.3273285646266046
+        },
+        "advantage_change": {
+          "estimate": 0.1683818378125,
+          "low": 0.16411242792827035,
+          "high": 0.17318513410671424
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "uci_main",
+        "better": "cart",
+        "worse": "copula",
+        "utility_gain": {
+          "estimate": 0.13435212369583505,
+          "low": 0.1101093627735499,
+          "high": 0.15680016779683276
+        },
+        "advantage_change": {
+          "estimate": 0.171882279375,
+          "low": 0.16761567807679792,
+          "high": 0.1767846796373773
+        },
+        "dominates": false
+      },
+      {
+        "configuration": "uci_main",
+        "better": "cart",
+        "worse": "tree",
+        "utility_gain": {
+          "estimate": 0.039564286459000564,
+          "low": 0.022747077051497526,
+          "high": 0.05711978357642431
+        },
+        "advantage_change": {
+          "estimate": 0.1490472371875,
+          "low": 0.14445783602591417,
+          "high": 0.15388496988874567
+        },
+        "dominates": false
+      }
+    ]
+  },
+  "claim_3a": {
+    "acs_main": {
+      "estimate": -0.013684680317277763,
+      "low": -0.032847823693961574,
+      "high": 0.004735116642518978
+    },
+    "uci_main": {
+      "estimate": -0.011345097525765773,
+      "low": -0.023257899231211136,
+      "high": -0.0014028529108062876
+    },
+    "outcome": "fails"
+  },
+  "claim_3b": {
+    "acs_main": {
+      "estimate": 0.00924944698922861,
+      "low": 0.004318040842402202,
+      "high": 0.014375130696279537
+    },
+    "uci_main": {
+      "estimate": -0.00195371620968484,
+      "low": -0.027175579993523442,
+      "high": 0.022853267290027075
+    },
+    "outcome": "mixed"
+  },
+  "claim_3b_check": {
+    "acs_main": {
+      "estimate": 0.009945096460331138,
+      "low": 0.005974910006575981,
+      "high": 0.013697736118504765
+    },
+    "uci_main": {
+      "estimate": -0.0013127518793470683,
+      "low": -0.013038696935141144,
+      "high": 0.010962704991115822
+    },
+    "outcome": "mixed"
+  }
+}
